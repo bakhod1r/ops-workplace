@@ -1,0 +1,5 @@
+# SSH
+
+## Nimani o'rganish
+
+- 

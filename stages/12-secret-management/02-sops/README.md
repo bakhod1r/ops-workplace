@@ -1,0 +1,5 @@
+# SOPS
+
+## Nimani o'rganish
+
+- 

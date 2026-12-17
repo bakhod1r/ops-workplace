@@ -1,0 +1,5 @@
+# Loki
+
+## Nimani o'rganish
+
+- 

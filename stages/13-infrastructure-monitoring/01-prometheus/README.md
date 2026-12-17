@@ -1,0 +1,5 @@
+# Prometheus
+
+## Nimani o'rganish
+
+- 

@@ -1,0 +1,5 @@
+# Pulumi
+
+## Nimani o'rganish
+
+- 

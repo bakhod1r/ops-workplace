@@ -1,0 +1,5 @@
+# FluxCD
+
+## Nimani o'rganish
+
+- 

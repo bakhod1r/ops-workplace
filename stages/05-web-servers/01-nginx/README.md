@@ -1,0 +1,5 @@
+# Nginx
+
+## Nimani o'rganish
+
+- 

@@ -1,0 +1,5 @@
+# Zabbix
+
+## Nimani o'rganish
+
+- 

@@ -1,0 +1,5 @@
+# Jenkins
+
+## Nimani o'rganish
+
+- 

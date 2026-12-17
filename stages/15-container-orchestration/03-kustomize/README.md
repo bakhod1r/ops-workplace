@@ -1,0 +1,5 @@
+# Kustomize
+
+## Nimani o'rganish
+
+- 
